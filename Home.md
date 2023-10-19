@@ -3,7 +3,8 @@ Welcome to the ubuntu wiki!
 
 # Install new version of zoom 
 
-mars@solar:~/Downloads$ 
+
+
 sudo dpkg -i zoom_amd64.deb
 
 [sudo] password for mars: 
@@ -18,4 +19,17 @@ Processing triggers for gnome-menus (3.36.0-1ubuntu3) ...
 Processing triggers for desktop-file-utils (0.26-1ubuntu3) ...
 Processing triggers for shared-mime-info (2.1-2) ...
 
-mars@solar:~/Downloads$ 
+
+# install chromium, line app 
+sudo snap install chromium
+
+# The easiest solution is to install Chromium (or Google Chrome), and run LINE on top of it.
+
+Install Chromium for the Ubuntu repository
+Run Chromium
+Within Chromium, go to http://line.me/ click on "Download" then click on "Chrome"
+
+Click "Install"
+The LINE app should start, asking you to enter your password
+
+
