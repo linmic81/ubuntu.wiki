@@ -46,5 +46,12 @@ sudo dpkg -i /Downloads/franz_5.7.0_amd64.deb
 # launch messenger; close it for pro version offering
 # launch again. login to messenger.
 
-# 
+# To reset the keyring on Ubuntu, you can either use the terminal or the file manager. 
+# In the terminal, use the command 
 
+# rm ~/.local/share/keyrings -fr
+
+# to remove the keyring directory and its contents. 
+# In the file manager, navigate to the ~/.gnome2/keyrings/ directory and delete 
+# any files ending with ".keyring". After resetting, 
+# choose not to set up any keyring password and opt for unsafe storage to prevent future password prompts.
