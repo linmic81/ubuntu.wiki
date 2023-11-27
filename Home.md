@@ -34,12 +34,13 @@ The LINE app should start, asking you to enter your password
 
 
 # install FB messenger
+# sudo apt install caprine
 
-# download file
-https://github.com/meetfranz/franz/releases/download/v5.7.0/franz_5.7.0_amd64.deb 
+# caprine messenger works!
 
-# install
-sudo dpkg -i /Downloads/franz_5.7.0_amd64.deb  
+
+# do not install franz - bad
+
 
 # Launch the Fraz messenger application from the launcher button under the Applications.
 # create an account and login to Fraz; select messenger
