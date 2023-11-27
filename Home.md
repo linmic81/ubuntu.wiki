@@ -32,6 +32,8 @@ Within Chromium, go to http://line.me/ click on "Download" then click on "Chrome
 Click "Install"
 The LINE app should start, asking you to enter your password
 
+# install whatsapp
+# sudo snap install whatsapp-for-linux
 
 # install FB messenger
 # sudo apt install caprine
