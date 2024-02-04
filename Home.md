@@ -80,3 +80,75 @@ The LINE app should start, asking you to enter your password
 # In the file manager, navigate to the ~/.gnome2/keyrings/ directory and delete 
 # any files ending with ".keyring". After resetting, 
 # choose not to set up any keyring password and opt for unsafe storage to prevent future password prompts.
+
+-- -----------------
+
+We can install the package virtualbox-guest-additions-iso in the host Ubuntu.
+
+sudo apt-get install virtualbox-guest-additions-iso
+
+
+The .iso file with an image of the OSE edition of the guest additions CD will install in the host directory /usr/share/virtualbox/VBoxGuestAdditions.iso. Mount this .iso file as a CD in your virtual machine's settings. In the guest you will then have access to a CD-ROM with the installer.
+
+sudo apt-get install virtualbox-guest-additions-iso
+
+---- output messages
+
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following additional packages will be installed:
+  binutils binutils-common binutils-x86-64-linux-gnu build-essential cpp-12
+  dctrl-tools dkms dpkg-dev fakeroot g++ g++-11 gcc gcc-11 gcc-12
+  libalgorithm-diff-perl libalgorithm-diff-xs-perl libalgorithm-merge-perl
+  libasan6 libasan8 libbinutils libc-dev-bin libc-devtools libc6-dev libcc1-0
+  libcrypt-dev libctf-nobfd0 libctf0 libdouble-conversion3 libdpkg-perl
+  libfakeroot libfile-fcntllock-perl libgcc-11-dev libgcc-12-dev
+  libgsoap-2.8.117 libitm1 liblsan0 liblzf1 libmd4c0 libnsl-dev libpcre2-16-0
+  libqt5core5a libqt5dbus5 libqt5gui5 libqt5network5 libqt5opengl5
+  libqt5printsupport5 libqt5svg5 libqt5widgets5 libqt5x11extras5
+  libsdl1.2debian libstdc++-11-dev libtirpc-dev libtsan0 libtsan2 libubsan1
+  libxcb-xinerama0 libxcb-xinput0 linux-libc-dev lto-disabled-list make
+  manpages-dev qt5-gtk-platformtheme qttranslations5-l10n rpcsvc-proto
+  virtualbox virtualbox-dkms virtualbox-qt
+Suggested packages:
+  binutils-doc gcc-12-locales cpp-12-doc debtags menu debian-keyring
+  g++-multilib g++-11-multilib gcc-11-doc gcc-multilib autoconf automake
+  libtool flex bison gcc-doc gcc-11-multilib gcc-11-locales gcc-12-multilib
+  gcc-12-doc glibc-doc git bzr qt5-image-formats-plugins qtwayland5
+  libstdc++-11-doc make-doc vde2
+The following NEW packages will be installed:
+  binutils binutils-common binutils-x86-64-linux-gnu build-essential cpp-12
+  dctrl-tools dkms dpkg-dev fakeroot g++ g++-11 gcc gcc-11 gcc-12
+  libalgorithm-diff-perl libalgorithm-diff-xs-perl libalgorithm-merge-perl
+  libasan6 libasan8 libbinutils libc-dev-bin libc-devtools libc6-dev libcc1-0
+  libcrypt-dev libctf-nobfd0 libctf0 libdouble-conversion3 libdpkg-perl
+  libfakeroot libfile-fcntllock-perl libgcc-11-dev libgcc-12-dev
+  libgsoap-2.8.117 libitm1 liblsan0 liblzf1 libmd4c0 libnsl-dev libpcre2-16-0
+  libqt5core5a libqt5dbus5 libqt5gui5 libqt5network5 libqt5opengl5
+  libqt5printsupport5 libqt5svg5 libqt5widgets5 libqt5x11extras5
+  libsdl1.2debian libstdc++-11-dev libtirpc-dev libtsan0 libtsan2 libubsan1
+  libxcb-xinerama0 libxcb-xinput0 linux-libc-dev lto-disabled-list make
+  manpages-dev qt5-gtk-platformtheme qttranslations5-l10n rpcsvc-proto
+  virtualbox virtualbox-dkms virtualbox-guest-additions-iso virtualbox-qt
+0 upgraded, 68 newly installed, 0 to remove and 2 not upgraded.
+Need to get 201 MB of archives.
+After this operation, 618 MB of additional disk space will be used.
+Do you want to continue? [Y/n] y
+
+-- ------------------------
+
+Setting up virtualbox (6.1.48-dfsg-1~ubuntu1.22.04.1) ...
+Setting up virtualbox-qt (6.1.48-dfsg-1~ubuntu1.22.04.1) ...
+Processing triggers for mailcap (3.70+nmu1ubuntu1) ...
+Processing triggers for desktop-file-utils (0.26-1ubuntu3) ...
+Processing triggers for hicolor-icon-theme (0.17-2) ...
+Processing triggers for gnome-menus (3.36.0-1ubuntu3) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.6) ...
+Processing triggers for man-db (2.10.2-1) ...
+Processing triggers for shared-mime-info (2.1-2) ...
+solar@solar8:~/Desktop$ 
+
+--- ------------------------------------------------
+
+
