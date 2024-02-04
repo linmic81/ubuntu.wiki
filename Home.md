@@ -43,7 +43,9 @@ mars@solar:~/Downloads$
 
 
 # install chromium, line app 
-sudo snap install chromium
+
+# sudo snap install chromium
+
 
 # The easiest solution is to install Chromium (or Google Chrome), and run LINE on top of it.
 
