@@ -153,4 +153,52 @@ solar@solar8:~/Desktop$
 
 --- ------------------------------------------------
 
+Citrix Workspace  / ICA Client
+https://www.citrix.com/downloads/workspace-app/linux/workspace-app-for-linux-latest.html
+
+file   icaclient_23.11.0.82_amd64.deb
+
+sudo apt install -f ./Downloads/icaclient_23.11.0.82_amd64.deb
+
+-- installation instructions
+https://docs.citrix.com/en-us/citrix-workspace-app-for-linux/install.html
+
+Run the installation using one of the following commands:
+
+    apt – Use the following command to install the Citrix Workspace app with dependency:
+     sudo apt install -f ./icaclient_<version>._amd64.deb
+      
+
+    To install the USB package, run the following command:
+     sudo apt install -f ctxusb_<version>._amd64.deb
+      
+
+    dpkg -i – Use the following command to install the Citrix Workspace app:
+
+     sudo dpkg -i icaclient_<version>_amd64.deb
+     sudo apt-get -f install
+      
+
+    To install the USB package, run the following command:
+
+     sudo dpkg -i ctxusb_<version>_amd64.deb
+     sudo apt-get -f install
+      
+
+    gdebi – Use the following command to install the Citrix Workspace app:
+
+     gdebi icaclient_<version>_amd64.deb
+      
+
+    To install the USB package, run the following command:
+
+     gdebi ctxusb_<version>_amd64.deb
+      
+
+    Note:
+    The ctxusb package is optional to support the generic USB redirection feature
+
+
+
+
 
